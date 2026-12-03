@@ -4,6 +4,8 @@ Hugo Browser 可以录制网页操作，并通过本机桥让 Codex 在用户授
 
 **[下载最新版插件和本机桥](https://github.com/Treasure-Secret-Base/hugo-browser-downloads/releases/latest)**
 
+**[📖 安装与使用教程：从下载、配对到日常操作](使用教程.md)**
+
 ## 安装
 
 1. 下载 `Hugo-Behavior-Capture-Extension-*.zip` 和 `Hugo-Local-Bridge-*.zip`，分别解压到不会移动或删除的固定目录。
@@ -11,7 +13,7 @@ Hugo Browser 可以录制网页操作，并通过本机桥让 Codex 在用户授
 3. 确保本机已安装 Codex CLI，终端中能运行 `codex --version`。双击桥包中的 `Setup-Codex.cmd`，自动注册 `hugo_browser` MCP。
 4. 在插件侧栏「本机 Agent」点击「连接 Agent」，复制配对请求发给同一台电脑上的 Codex。连接成功后，新开 Codex 对话，请它使用 `hugo_browser` MCP 列出 Chrome 标签页。
 
-详细说明在两个安装包内。默认连接端口为 55455，可在插件侧栏选择其他端口；配对请求会指导 Codex 同步配置。已有其他用途的同名 MCP 配置不会被覆盖。若找不到新工具，重启 Codex 后重试。
+请先阅读上面的完整教程；安装包内也有随版本提供的说明。默认连接端口为 55455，可在插件侧栏选择其他端口；配对请求会指导 Codex 同步配置。已有其他用途的同名 MCP 配置不会被覆盖。若找不到新工具，重启 Codex 后重试。
 
 ## 更新与校验
 
